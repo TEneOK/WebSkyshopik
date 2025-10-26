@@ -5,7 +5,6 @@ import java.util.UUID;
 public class DiscountedProduct  extends Product {
     private final int price;
     private final int discount;
-    private final UUID id;
 
     public DiscountedProduct(String name, int price, int discount) {
         super(name);

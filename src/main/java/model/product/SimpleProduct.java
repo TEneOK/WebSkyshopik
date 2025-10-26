@@ -6,12 +6,10 @@ import java.util.UUID;
 
 public class SimpleProduct extends Product {
     private final int price;
-    private final UUID id;
 
     @JsonIgnore
     public SimpleProduct(String name, int price) {
         super(name);
-        this.id = UUID.randomUUID();
         if (price <= 0) {
             throw new IllegalArgumentException(
                     "товар " + name + " не соответсвует условиям цены"

@@ -6,11 +6,10 @@ import java.util.UUID;
 
 public class FixPriceProduct extends Product {
     private static final int fixPrice = 59;
-    private final UUID id;
+
 
     public FixPriceProduct(String name) {
         super(name);
-        this.id = UUID.randomUUID();
     }
 
     @Override
