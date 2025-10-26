@@ -1,11 +1,11 @@
 package org.skypro.skyshop.service;
 
-import model.article.Article;
-import model.product.DiscountedProduct;
-import model.product.FixPriceProduct;
-import model.product.Product;
-import model.product.SimpleProduct;
-import model.search.Searchable;
+import org.skypro.skyshop.model.article.Article;
+import org.skypro.skyshop.model.product.DiscountedProduct;
+import org.skypro.skyshop.model.product.FixPriceProduct;
+import org.skypro.skyshop.model.product.Product;
+import org.skypro.skyshop.model.product.SimpleProduct;
+import org.skypro.skyshop.model.search.Searchable;
 import org.springframework.stereotype.Service;
 
 import java.util.*;
@@ -19,6 +19,10 @@ public class StorageService {
         this.uuidProduct = new HashMap<>();
         this.uuidArticle = new HashMap<>();
         fillWithTestData();
+    }
+
+    public Optional<Product> getProductById(UUID id) {
+        return Optional.ofNullable(uuidProduct.get(id));
     }
 
     public Collection<Article> getAllArticles() {

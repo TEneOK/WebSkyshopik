@@ -1,6 +1,6 @@
-package model.product;
+package org.skypro.skyshop.model.product;
 
-import model.search.Searchable;
+import org.skypro.skyshop.model.search.Searchable;
 import com.fasterxml.jackson.annotation.JsonIgnore;
 
 import java.util.Objects;

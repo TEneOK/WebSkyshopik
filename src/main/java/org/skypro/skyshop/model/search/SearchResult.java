@@ -1,6 +1,6 @@
-package model.search;
+package org.skypro.skyshop.model.search;
 
-import model.product.Product;
+import org.skypro.skyshop.model.product.Product;
 
 import java.util.UUID;
 

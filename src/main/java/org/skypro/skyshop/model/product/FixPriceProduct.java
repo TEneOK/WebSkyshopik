@@ -1,4 +1,4 @@
-package model.product;
+package org.skypro.skyshop.model.product;
 
 import com.fasterxml.jackson.annotation.JsonIgnore;
 
