@@ -28,7 +28,7 @@ public class SearchResult {
     }
 
     public static SearchResult fromSearchable(Searchable searchable) {
-        Product product = (Product) searchable;  // безопасно, т.к. Product implements Searchable
+        Product product = (Product) searchable;
 
         return new SearchResult(
                 searchable.getId(),
